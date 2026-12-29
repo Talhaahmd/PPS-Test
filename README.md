@@ -8,7 +8,9 @@ Built with React 18 and Vite. There is **no backend**: all data is mock data sto
 
 ## Try it
 
-Download [`PPS ERP Prototype.html`](PPS%20ERP%20Prototype.html) and open it in a browser. It is a single self-contained file, so no install or server is needed.
+**Live demo: https://talhaahmd.github.io/PPS-Test/**
+
+To run it offline, download [`PPS ERP Prototype.html`](PPS%20ERP%20Prototype.html) and open it in a browser. It is a single self-contained file, so no install or server is needed.
 
 Sign in with a demo account:
 
@@ -82,6 +84,8 @@ Then open http://127.0.0.1:5173.
 
 - `npm run build` produces a self-contained `app/dist/index.html`.
 - `npm run preview` serves the built version.
+
+The live demo is served from the `gh-pages` branch, which holds a copy of `PPS ERP Prototype.html` as `index.html`. It does not update when `main` changes.
 
 ## Project layout
 
