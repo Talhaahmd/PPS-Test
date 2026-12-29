@@ -1,0 +1,7 @@
+node_modules/
+app/dist/
+.DS_Store
+.env*
+# Source requirement documents, kept out of the public repository
+*.pdf
+*.docx
