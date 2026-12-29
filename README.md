@@ -8,7 +8,9 @@ Built with React 18 and Vite. There is **no backend**: all data is mock data sto
 
 ## Try it
 
-**Live demo: https://talhaahmd.github.io/PPS-Test/**
+**Live demo: https://pps-test-app.vercel.app**
+
+Also on GitHub Pages: https://talhaahmd.github.io/PPS-Test/
 
 To run it offline, download [`PPS ERP Prototype.html`](PPS%20ERP%20Prototype.html) and open it in a browser. It is a single self-contained file, so no install or server is needed.
 
